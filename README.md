@@ -2,9 +2,6 @@
 
 > **"Shoot, Destroy, Survive!"** > A high-speed retro arcade shooter built with Python & Pygame.
 
-![X-Wars Thumbnail](x_wars_thumbnail.png)
-*(Note: Ensure your thumbnail image is in the same folder)*
-
 ## 📄 About The Project
 This project is part of my **Python Alphabet Challenge**, where I build a unique project for every letter of the alphabet. 
 
@@ -55,3 +52,4 @@ This project is part of my **Python Alphabet Challenge**, where I build a unique
 
 ---
 *If you liked this project, give it a ⭐ on GitHub!*
+
